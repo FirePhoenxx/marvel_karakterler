@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0a0a15, #000);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* ---------- TITLE ---------- */
+h1 {
+  text-align: center;
+  margin: 30px 0;
+  letter-spacing: 2px;
+}
+
+/* ---------- GRID ---------- */
+#characters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ---------- CARD / BUTTON ---------- */
+.card {
+  position: relative; /* ⭐ YILDIZ İÇİN ŞART */
+
+  height: 260px;
+  border-radius: 18px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  cursor: pointer;
+
+  border: 2px solid rgba(255,255,255,0.15);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+  border-color: rgba(255,255,255,0.6);
+}
+
+.card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* ---------- FAVORİ YILDIZ ---------- */
+.star {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  font-size: 22px;
+  color: rgba(255,255,255,0.35);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  z-index: 10;
+}
+
+.star:hover {
+  transform: scale(1.2);
+  color: gold;
+}
+
+.star.active {
+  color: gold;
+  text-shadow:
+    0 0 6px gold,
+    0 0 14px rgba(255,215,0,0.8);
+}
+
+/* ---------- KARAKTER ARKAPLANLARI ---------- */
+
+.uatu {
+  background: radial-gradient(circle at top, #3a4ca8, #050510);
+}
+
+.ironman {
+  background: linear-gradient(135deg, #8b0000, #ffcc00);
+}
+
+.thor {
+  background: linear-gradient(135deg, #0d1b3d, #6fb7ff);
+}
+
+.loki {
+  background: linear-gradient(135deg, #0b3d2e, #4cffb3);
+}
+
+.captainamerica {
+  background: linear-gradient(135deg, #002868, #bf0a30);
+}
+
+.hulk {
+  background: linear-gradient(135deg, #1e5b2a, #7dff7d);
+}
+
+.blackpanther {
+  background: linear-gradient(135deg, #000000, #4b1366);
+}
+
+.spiderman {
+  background: linear-gradient(135deg, #b11226, #003f8f);
+}
+
+/* 🔥 GHOST RIDER */
+.ghostrider {
+  background: linear-gradient(135deg, #ff6a00, #2b0000);
+}
+
+/* 🟣 DOCTOR STRANGE */
+.strange {
+  background: linear-gradient(135deg, #3b0066, #ff9800);
+}
+
+/* 🔴 SCARLET WITCH */
+.wanda {
+  background: linear-gradient(135deg, #6a0000, #ff1a3d);
+}
+
+/* 🟡 VISION */
+.vision {
+  background: linear-gradient(135deg, #7a0019, #ffd700);
+}
+
+/* 🟥 DAREDEVIL */
+.daredevil {
+  background: linear-gradient(135deg, #8b0000, #1a0000);
+}
+
+/* 🟥 DEADPOOL */
+.deadpool {
+  background: linear-gradient(135deg, #5a0000, #000);
+}
+/* 🕷️ BLACK WIDOW */
+.blackwidow {
+  background: linear-gradient(135deg, #0a0a0a, #8b0000);
+}
+/* ===== CHARACTER DETAIL PAGE – FORCE FIX ===== */
+
+/* SADECE character.html'de çalışsın diye */
+body:not(#characters) {
+  text-align: center;
+}
+
+/* Karakter ismi */
+body h1 {
+  font-size: 3rem;
+  margin-top: 60px;
+  margin-bottom: 10px;
+}
+
+/* Gerçek isim */
+body h3 {
+  opacity: 0.7;
+  margin-bottom: 24px;
+}
+
+/* Açıklama ORTALI */
+body p {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+/* Powers başlığı — 1 satır aşağı */
+body h2 {
+  margin-top: 28px;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+/* Güçler ORTALI */
+body ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+}
+
+body li {
+  margin: 6px 0;
+  opacity: 0.9;
+}
+/* Powers & Abilities biraz daha aşağı */
+body h2 {
+  margin-top: 95px;   /* ← bunu arttırdık */
+}

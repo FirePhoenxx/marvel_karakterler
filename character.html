@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Marvel Character</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="characterPage">
+
+  <button class="back-btn" onclick="history.back()">← Back</button>
+
+  <div class="character-box">
+    <h1 id="charName"></h1>
+    <h3 id="charRealName"></h3>
+
+    <p id="charDescription" class="description"></p>
+
+    <h4>Powers & Abilities</h4>
+    <ul id="charPowers"></ul>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const charId = params.get("id");
+
+    fetch("data/characters.json")
+      .then(res => res.json())
+      .then(data => {
+        const character = data.find(c => c.id === charId);
+        if (!character) return;
+
+        document.getElementById("charName").innerText = character.name;
+        document.getElementById("charRealName").innerText = character.realName;
+        document.getElementById("charDescription").innerText = character.description;
+
+        const powersList = document.getElementById("charPowers");
+        powersList.innerHTML = "";
+
+        character.powers.forEach(power => {
+          const li = document.createElement("li");
+          li.innerText = power;
+          powersList.appendChild(li);
+        });
+
+        // Arkaplan class
+        document.body.classList.add(character.id);
+      });
+  </script>
+
+</body>
+</html>

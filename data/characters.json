@@ -1,0 +1,107 @@
+[
+  {
+    "id": "uatu",
+    "name": "The Watcher",
+    "realName": "Uatu",
+    "description": "An ancient cosmic being sworn to observe the universe without interference.",
+    "powers": ["Cosmic awareness", "Immortality", "Reality observation"]
+  },
+  {
+    "id": "ironman",
+    "name": "Iron Man",
+    "realName": "Tony Stark",
+    "description": "A genius inventor who built a powered suit to become a hero.",
+    "powers": ["Powered armor", "Flight", "Repulsor blasts"]
+  },
+  {
+    "id": "thor",
+    "name": "Thor",
+    "realName": "Thor Odinson",
+    "description": "The Asgardian God of Thunder and protector of realms.",
+    "powers": ["Lightning control", "Super strength", "Mjolnir"]
+  },
+  {
+    "id": "loki",
+    "name": "Loki",
+    "realName": "Loki Laufeyson",
+    "description": "The God of Mischief and master of deception.",
+    "powers": ["Illusions", "Shapeshifting", "Sorcery"]
+  },
+  {
+    "id": "captainamerica",
+    "name": "Captain America",
+    "realName": "Steve Rogers",
+    "description": "A super soldier and symbol of hope.",
+    "powers": ["Enhanced strength", "Shield mastery", "Leadership"]
+  },
+  {
+    "id": "hulk",
+    "name": "Hulk",
+    "realName": "Bruce Banner",
+    "description": "A being of limitless strength fueled by rage.",
+    "powers": ["Unlimited strength", "Regeneration", "Durability"]
+  },
+  {
+    "id": "blackpanther",
+    "name": "Black Panther",
+    "realName": "T'Challa",
+    "description": "The king of Wakanda and protector of his people.",
+    "powers": ["Enhanced senses", "Vibranium suit", "Combat mastery"]
+  },
+  {
+    "id": "spiderman",
+    "name": "Spider-Man",
+    "realName": "Peter Parker",
+    "description": "A young hero with spider-like abilities.",
+    "powers": ["Spider-sense", "Wall crawling", "Agility"]
+  },
+  {
+    "id": "blackwidow",
+    "name": "Black Widow",
+    "realName": "Natasha Romanoff",
+    "description": "A master spy and elite combatant.",
+    "powers": ["Martial arts", "Espionage", "Tactical skills"]
+  },
+  {
+    "id": "vision",
+    "name": "Vision",
+    "realName": "Vision",
+    "description": "An android born from advanced AI and the Mind Stone.",
+    "powers": ["Density control", "Energy beams", "Flight"]
+  },
+  {
+    "id": "wanda",
+    "name": "Scarlet Witch",
+    "realName": "Wanda Maximoff",
+    "description": "A powerful wielder of chaos magic.",
+    "powers": ["Chaos magic", "Reality warping", "Telekinesis"]
+  },
+  {
+    "id": "strange",
+    "name": "Doctor Strange",
+    "realName": "Stephen Strange",
+    "description": "The Sorcerer Supreme and protector of reality.",
+    "powers": ["Magic", "Time manipulation", "Astral projection"]
+  },
+  {
+    "id": "ghostrider",
+    "name": "Ghost Rider",
+    "realName": "Johnny Blaze",
+    "description": "A supernatural spirit of vengeance.",
+    "powers": ["Hellfire", "Penance stare", "Supernatural strength"]
+  },
+  {
+    "id": "deadpool",
+    "name": "Deadpool",
+    "realName": "Wade Wilson",
+    "description": "A mercenary with a twisted sense of humor.",
+    "powers": ["Regeneration", "Weapon mastery", "Fourth wall breaking"]
+  },
+  {
+    "id": "daredevil",
+    "name": "Daredevil",
+    "realName": "Matt Murdock",
+    "description": "A blind lawyer with heightened senses.",
+    "powers": ["Radar sense", "Martial arts", "Agility"]
+  }
+]

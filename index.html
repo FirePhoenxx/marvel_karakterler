@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Marvel Characters</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Marvel Characters</h1>
+
+<button id="showFav">★ Favorites</button>
+
+<div id="characters"></div>
+
+<script>
+  let characters = [];
+  let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+
+  fetch("data/characters.json")
+    .then(res => res.json())
+    .then(data => {
+      characters = data;
+      render(characters);
+    });
+
+  function toggleFav(id) {
+    if (favorites.includes(id)) {
+      favorites = favorites.filter(f => f !== id);
+    } else {
+      favorites.push(id);
+    }
+    localStorage.setItem("favorites", JSON.stringify(favorites));
+    render(characters);
+  }
+
+  function render(list) {
+    const container = document.getElementById("characters");
+    container.innerHTML = "";
+
+    list.forEach(char => {
+      const card = document.createElement("div");
+      card.className = `card ${char.className}`;
+
+      const isFav = favorites.includes(char.id);
+
+      card.innerHTML = `
+        <span class="star ${isFav ? "active" : ""}" data-id="${char.id}">★</span>
+        <h3>${char.name}</h3>
+        <p>${char.realName}</p>
+      `;
+
+      // ⭐ FAVORİ TIKLAMA
+      card.querySelector(".star").onclick = (e) => {
+        e.stopPropagation();
+        toggleFav(char.id);
+      };
+
+      // KART TIKLAMA
+      card.onclick = () => {
+        window.location.href = `character.html?id=${char.id}`;
+      };
+
+      container.appendChild(card);
+    });
+  }
+
+  document.getElementById("showFav").onclick = () => {
+    const favChars = characters.filter(c => favorites.includes(c.id));
+    render(favChars);
+  };
+</script>
+
+
+</body>
+</html>
